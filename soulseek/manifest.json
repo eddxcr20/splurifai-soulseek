@@ -1,0 +1,16 @@
+{
+  "id": "soulseek",
+  "name": "Soulseek",
+  "version": "1.0.4",
+  "apiVersion": 1,
+  "source": "https://github.com/eddxcr20/splurifai-soulseek/tree/main/soulseek",
+  "description": "Ofrece archivos de música de Soulseek a través de un relé tuyo (el que corre junto a slskd, en tu PC o en tu servidor). Al instalar le das la dirección del relé; solo habla con ella y no contacta ningún otro sitio. No es de la red de Splurifai: sus ofertas no llevan hash, distancia ni reputación.",
+  "sites": [],
+  "linkHosts": [],
+  "server": true,
+  "operations": {
+    "offers": ["song"],
+    "open": ["song"],
+    "status": ["song"]
+  }
+}
