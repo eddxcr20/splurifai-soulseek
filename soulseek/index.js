@@ -96,4 +96,10 @@ async function status(args) {
   };
 }
 
-export default { offers, open, status };
+async function cancel(args) {
+  if (typeof args?.offerId !== "string" || args.offerId === "") host.fail("notFound", "Falta la oferta");
+  parseJson(await call("cancel", { offerId: args.offerId }));
+  return null;
+}
+
+export default { offers, open, status, cancel };

@@ -5,10 +5,10 @@
       "id": "soulseek",
       "name": "Soulseek",
       "description": "Ofrece archivos de música de Soulseek a través de un relé tuyo (el que corre junto a slskd, en tu PC o en tu servidor). Al instalar le das la dirección del relé; solo habla con ella y no contacta ningún otro sitio. No es de la red de Splurifai: sus ofertas no llevan hash, distancia ni reputación.",
-      "version": "1.0.4",
+      "version": "1.2.0",
       "apiVersion": 1,
       "publicKey": "9b631e404fc58a75a4ec08e7663c7dd0bb575f70f530a34a89b5e066ab620a97",
-      "url": "soulseek-1.0.4.splurifai"
+      "url": "soulseek-1.2.0.splurifai"
     }
   ]
 }

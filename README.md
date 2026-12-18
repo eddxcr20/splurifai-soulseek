@@ -2,7 +2,7 @@
 
 La extensión de Splurifai que ofrece archivos de música de Soulseek a través de un relé tuyo, en tu PC o en tu servidor. Es un producto aparte de la app, que viene sin extensiones y nunca almacena, indexa ni transmite audio por su cuenta.
 
-- **Soulseek 1.0.4** · [código](soulseek/) · [archivo](repository/soulseek-1.0.4.splurifai) · firmante `9b631e404fc58a75a4ec08e7663c7dd0bb575f70f530a34a89b5e066ab620a97`
+- **Soulseek 1.2.0** · [código](soulseek/) · [archivo](repository/soulseek-1.2.0.splurifai) · firmante `9b631e404fc58a75a4ec08e7663c7dd0bb575f70f530a34a89b5e066ab620a97`
   Ofrece archivos de música de Soulseek a través de un relé tuyo (el que corre junto a slskd, en tu PC o en tu servidor). Al instalar le das la dirección del relé; solo habla con ella y no contacta ningún otro sitio. No es de la red de Splurifai: sus ofertas no llevan hash, distancia ni reputación.
 
 ## Qué hace
